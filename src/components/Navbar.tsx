@@ -27,6 +27,14 @@ const Navbar = () => {
               {l.label}
             </a>
           ))}
+          <a
+            href="/resume.pdf"
+            download="DKM Resume.pdf"
+            className="text-sm text-muted-foreground hover:text-primary transition-colors tracking-wide"
+            title="Download resume"
+          >
+            Resume
+          </a>
         </div>
       </div>
     </nav>
